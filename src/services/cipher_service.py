@@ -2,7 +2,7 @@ class CipherService:
     @staticmethod
     def encrypt(data: str) -> str:
         if not data.isdigit() or len(data) != 6:
-            raise ValueError("Data must be exactly a 6-digit integer.")
+            raise ValueError("Los datos deben ser un número entero de exactamente 6 dígitos.")
         
         # Shift digits: (digit + 7) % 10
         shifted = [(int(digit) + 7) % 10 for digit in data]
@@ -17,7 +17,7 @@ class CipherService:
     @staticmethod
     def decrypt(data: str) -> str:
         if not data.isdigit() or len(data) != 6:
-            raise ValueError("Data must be exactly a 6-digit integer.")
+            raise ValueError("Los datos deben ser un número entero de exactamente 6 dígitos.")
         
         digits = [int(digit) for digit in data]
         
