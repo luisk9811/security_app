@@ -12,6 +12,7 @@ class AppController(QMainWindow):
         self.stacked_widget = QStackedWidget()
         self.setCentralWidget(self.stacked_widget)
         
+        # Registro de las vistas principales de la aplicación
         self.stacked_widget.addWidget(MainView(self))
         self.stacked_widget.addWidget(EncryptView(self))
         self.stacked_widget.addWidget(DecryptView(self))
